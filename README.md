@@ -20,3 +20,8 @@ Two-factor Andersen Commodity Vol Surface Model (PFE risk factor modelling)
 
 Receiver Swaption Pricing with Normal SABR
 	- First page of the note, the Hagan normal vol / Bachelier formulas and tests; see [the project README](SABRSwaptionPricer/README.md)
+
+/BondFutureOption/
+
+Euro-Bund Futures Option Pricing with Normal SABR (CTD DV01, Greeks, historical VaR / ES)
+	- First page of the report, the smile and VaR plots, and a demo of the model; see [the project README](BondFutureOption/README.md)

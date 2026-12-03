@@ -173,6 +173,9 @@ ClassicOptionPricing/pythonScript/EquitySpreadOptionContingentOnFx/params.yaml
 # SABRSwaptionPricer: only the showcase folder is public.
 # The developer folder (full note, LaTeX source, worked example, risk, Covid scenario, notes) stays local.
 /SABRSwaptionPricer_Dev/
+# BondFutureOption: only the showcase folder is public.
+# The developer folder (full report and LaTeX source, Bloomberg data, pricer, risk, VaR, notes) stays local.
+/BondFutureOption_Dev/
 /DatabentoAccessNotes.md
 *.duckdb
 *.duckdb.wal
