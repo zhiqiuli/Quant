@@ -4,8 +4,8 @@ A showcase of a project that prices European, physically settled USD receiver sw
 normal SABR model (β = 0). It uses the Hagan normal implied vol and the Bachelier formula.
 
 This folder contains the first page of the note and the core formulas, with offline tests. The full
-note (1Y × 5Y receiver worked example off a SOFR OIS curve, DV01 / gamma / vega, and a 2020 Covid
-stress scenario on the curve and the vol surface) is available on request.
+note (1Y × 5Y receiver worked example off a SOFR OIS curve, DV01 / gamma / vega, and a historical
+scenario on the curve and the vol surface) is available on request.
 
 ## Contents
 
