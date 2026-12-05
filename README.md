@@ -35,5 +35,5 @@ Euro-Bund futures option pricing with normal SABR: CTD DV01, Greeks, and histori
 
 ## Disclaimer
 
-Independent private research, with no affiliation to any institution. Copyright © 2024–2026
+Independent private research, with no affiliation to any institution. Copyright © 2017–2027
 Zhiqiu Li. All rights reserved. See the full [disclaimer](DISCLAIMER.md).

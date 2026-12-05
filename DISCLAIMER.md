@@ -44,7 +44,7 @@ contain errors. Any use of them is at your own risk.
 
 ## Copyright
 
-Copyright © 2024–2026 Zhiqiu Li. All rights reserved.
+Copyright © 2017–2027 Zhiqiu Li. All rights reserved.
 
 No license is granted. No part of this repository may be copied, modified, redistributed or used
 for commercial purposes without my prior written permission. Third-party materials, such as the
