@@ -182,3 +182,9 @@ ClassicOptionPricing/pythonScript/EquitySpreadOptionContingentOnFx/params.yaml
 *.aux
 *.log
 *.out
+# HullWhite: developer folder (Bloomberg €STR curve, notes, scripts) stays local.
+/HullWhite_Dev/
+# CorpBondScenarios: Bloomberg data and the TRS scenario work stay local.
+/CorpBondScenarios/
+# Excel lock files
+~$*

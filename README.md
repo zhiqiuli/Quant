@@ -1,29 +1,39 @@
 # Quant
 
-Independent private research, with no affiliation to any institution. Copyright © 2024–2026 Zhiqiu Li. All rights reserved. See the [disclaimer](DISCLAIMER.md).
+Quantitative finance research projects in derivatives pricing and risk.
 
-/ClassicOptionPricing/
+## Projects
 
-European Option Pricing (Analytic, Sim, Tree, PDE)
+### [Two-factor Andersen model for commodity vol surfaces](TwoFactorAndersenRiskFactorModel/)
 
-American Option Pricing (Sim-LS, Tree)
+Two-factor Andersen commodity vol surface model for potential future exposure (PFE) risk factor
+modelling.
 
-Equity Dispersion Pricing
-	- 2 equity dispersion trades are provided as the examples
+- Overview of the model, a vol-curve fit and a synthetic-data demo
+- Details in the [project README](TwoFactorAndersenRiskFactorModel/README.md)
 
-FX Option Pricing
+### [Receiver swaption pricing with normal SABR](SABRSwaptionPricer/)
 
-/TwoFactorAndersenRiskFactorModel/
+Receiver swaption pricing with the normal SABR model.
 
-Two-factor Andersen Commodity Vol Surface Model (PFE risk factor modelling)
-	- Overview of the model, a vol-curve fit and a synthetic-data demo; see [the project README](TwoFactorAndersenRiskFactorModel/README.md)
+- First page of the note, the Hagan normal vol and Bachelier formulas, and tests
+- Details in the [project README](SABRSwaptionPricer/README.md)
 
-/SABRSwaptionPricer/
+### [Euro-Bund futures option pricer](BondFutureOption/)
 
-Receiver Swaption Pricing with Normal SABR
-	- First page of the note, the Hagan normal vol / Bachelier formulas and tests; see [the project README](SABRSwaptionPricer/README.md)
+Euro-Bund futures option pricing with normal SABR: CTD DV01, Greeks, and historical VaR / ES.
 
-/BondFutureOption/
+- First page of the report, the smile and VaR plots, and a demo of the model
+- Details in the [project README](BondFutureOption/README.md)
 
-Euro-Bund Futures Option Pricing with Normal SABR (CTD DV01, Greeks, historical VaR / ES)
-	- First page of the report, the smile and VaR plots, and a demo of the model; see [the project README](BondFutureOption/README.md)
+### [Classic option pricing](ClassicOptionPricing/)
+
+- European option pricing: analytic, simulation, tree and PDE
+- American option pricing: Longstaff-Schwartz simulation and tree
+- Equity dispersion pricing, with two example trades
+- FX option pricing
+
+## Disclaimer
+
+Independent private research, with no affiliation to any institution. Copyright © 2024–2026
+Zhiqiu Li. All rights reserved. See the full [disclaimer](DISCLAIMER.md).
