@@ -1,5 +1,7 @@
 # Quant
 
+Independent private research, with no affiliation to any institution. Copyright © 2024–2026 Zhiqiu Li. All rights reserved. See the [disclaimer](DISCLAIMER.md).
+
 /ClassicOptionPricing/
 
 European Option Pricing (Analytic, Sim, Tree, PDE)
