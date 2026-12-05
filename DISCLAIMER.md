@@ -2,21 +2,25 @@
 
 ## Independent private research
 
-All research, code, notes, reports and figures in this repository are my own independent, private
-work.
+All research, code, notes, reports and figures in this repository are my own personal research. I
+carried out this work independently, in a personal capacity, using only publicly available
+information.
 
-- This work is not affiliated with, sponsored by, endorsed by or produced on behalf of any employer,
-  financial institution, university or other organization, past or present.
-- The views, methods and results are mine alone. They do not represent the views, models, positions
-  or practices of any institution.
-- No confidential or proprietary information belonging to any institution is used in this
-  repository.
-- All information in this repository is based on publicly available sources, such as published
-  academic literature, public market conventions and market data. Any third-party information
-  remains subject to its applicable license or terms of use.
-- Any similarity to the models, methods, results or materials of any institution or third party is
-  purely coincidental, or comes from the use of the same publicly available methods and
-  literature.
+- **No affiliation.** This repository and its contents are not affiliated with, sponsored by,
+  endorsed by, or produced for or on behalf of any employer, financial institution, university or
+  other organization, past or present.
+- **Personal views.** The views, methods, models and results are mine alone. They do not represent
+  the views, models, positions or practices of any institution.
+- **Public information only.** This work uses only publicly available information: published
+  academic literature, public market conventions and exchange rules, and market data available to
+  the public, either freely or through commercial data providers. It contains no confidential or
+  proprietary information, and no material non-public information, belonging to or obtained from
+  any employer, client or other institution.
+- **Third-party terms.** Third-party information remains subject to its applicable license or terms
+  of use.
+- **Similarity elsewhere.** Any similarity to models, methods, implementations, results or
+  materials found elsewhere, including those of any institution or third party, is coincidental or
+  comes from the use of the same publicly available methods and literature.
 
 ## Data sources
 
