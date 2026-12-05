@@ -26,10 +26,10 @@ Euro-Bund futures option pricing with normal SABR: CTD DV01, Greeks, and histori
 - First page of the report, the smile and VaR plots, and a demo of the model
 - Details in the [project README](BondFutureOption/README.md)
 
-### [Total return swap scenarios on bond ETFs](BondEtfTrsScenario/) 📉
+### [Scenario analysis of total return swaps on bond ETFs](BondEtfTrsScenario/) 📉
 
-Scenario P&L of short total return swaps on bond ETFs (LQD, HYG and EMB), each repriced through a
-proxy bond under the 2020 Covid credit and Treasury shocks.
+Scenario P&L of total return swaps on bond ETFs, paying the return on the ETFs, or equivalently
+shorting them.
 
 - The proxy bond and G-spread versus OAS figures, and a demo of the scenario
 - Details in the [project README](BondEtfTrsScenario/README.md)
