@@ -38,7 +38,7 @@ shorting them.
 
 Historical VaR of a WTI futures option and an at-the-money straddle, priced with the normal model.
 
-- One-page summary, the P&L and history plots, and the pricer with tests
+- First page of the report, the P&L and history plots, and the pricer with tests
 - Details in the [project README](CommodityOptionVaR/README.md)
 
 ### [Classic option pricing](ClassicOptionPricing/) 🧮

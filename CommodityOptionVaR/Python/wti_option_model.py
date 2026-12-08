@@ -1,8 +1,9 @@
 """WTI futures option: Black-76 and normal (Bachelier) pricing, the premium-matched normal vol and
 normal-model Greeks.
 
-These are the pricing formulas behind Documentation/wti_futures_option_var_summary.pdf. Prices and
-vols are in $/bbl; a position is a list of (CALL or PUT, barrels) legs at one strike.
+These are the pricing formulas behind the report, whose first page is
+Documentation/wti_futures_option_var_page1.pdf. Prices and vols are in $/bbl; a position is a list
+of (CALL or PUT, barrels) legs at one strike.
 """
 import math
 

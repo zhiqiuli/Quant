@@ -6,7 +6,7 @@ normal vol that gives the same premium as Bloomberg's Black-76 quote. Each histo
 futures price by the 4th contract's ratio back-adjusted return and the Black vol by the same
 contract's at-the-money vol change, and the option is repriced in full.
 
-This folder contains a one-page summary of the report, two of its figures, and the pricer with a
+This folder contains the first page of the report, two of its figures, and the pricer with a
 demo on illustrative inputs and offline tests. The full report (data and checks, Bloomberg's
 pricing convention, the conversion from Black to normal vol, VaR and ES with variants and tail days,
 the straddle, limitations) is available on request.
@@ -15,7 +15,7 @@ the straddle, limitations) is available on request.
 
 | Path | What |
 |---|---|
-| `Documentation/wti_futures_option_var_summary.pdf` | One-page summary: the call's 1-day P&L distribution, the futures and vol history, and the straddle's premium, Greeks and VaR |
+| `Documentation/wti_futures_option_var_page1.pdf` | First page of the report: abstract, the position, the call's 1-day P&L distribution, deal and market inputs |
 | `Documentation/pnl_histogram.png` | 1-day P&L of one long call over 504 historical days, with VaR and ES |
 | `Documentation/futures_vol_history.png` | The 4th WTI contract over two years: settlement and ratio back-adjusted price, and at-the-money Black vol |
 | `Python/wti_option_model.py` | Bloomberg's time and discount convention, Black-76 and Bachelier on a future, the premium-matched normal vol, normal-model Greeks, zero-delta strikes |
