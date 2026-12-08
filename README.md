@@ -34,6 +34,13 @@ shorting them.
 - The proxy bond and G-spread versus OAS figures, and a demo of the scenario
 - Details in the [project README](BondEtfTrsScenario/README.md)
 
+### [Historical VaR of a WTI futures option](CommodityOptionVaR/) ⛽
+
+Historical VaR of a WTI futures option and an at-the-money straddle, priced with the normal model.
+
+- One-page summary, the P&L and history plots, and the pricer with tests
+- Details in the [project README](CommodityOptionVaR/README.md)
+
 ### [Classic option pricing](ClassicOptionPricing/) 🧮
 
 - European option pricing: analytic, simulation, tree and PDE
