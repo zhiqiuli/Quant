@@ -1,17 +1,19 @@
 # Two-factor Andersen model for commodity vol surfaces
 
 A showcase of a project that fits the two-factor Andersen model (Andersen, 2010) to commodity
-implied and historical vol curves for potential-future-exposure risk-factor modelling.
+implied and historical vol curves for potential-future-exposure risk-factor modeling. The production
+benchmark it is compared with is a PCA model of the futures curve.
 
 This folder contains a short overview and a few demos that run on **synthetic data**. The full
-implementation (market-data pipeline, calibration for WTI, Brent and Henry Hub, seasonality) is available on request.
+implementation (market-data pipeline, calibration for WTI, Brent and Henry Hub, seasonality, PCA benchmark) is available on request.
 
 ## Contents
 
 | Path | What |
 |---|---|
-| `Documentation/two_factor_andersen_model_page1.pdf` | First page of the model notes: model definition and parameter meaning |
+| `Documentation/two_factor_andersen_model_pages1-2.pdf` | First two pages of the model notes: abstract, introduction, model definition, parameter interpretation and the least-squares calibration |
 | `Documentation/henry_hub_simulation.png` | Henry Hub front-month Monte Carlo simulation (2.5% / 97.5% percentiles, median, initial curve) from the full implementation, 5000 paths, with seasonality |
+| `Documentation/wti_pca_production_simulation.png` | Production benchmark model (PCA) performance: WTI contracts at tenors 1, 12 and 24 simulated over 1 year with contract rolling (mean, 2.5% / 97.5% percentiles) from the full implementation, 3 components, 5000 paths |
 | `Python/andersen_model.py` | Model vol curve and a simple least-squares fit |
 | `Python/demo_synthetic_fit.py` | Fits synthetic ATM implied and historical vol curves (implied above historical) and writes `Documentation/demo_fit.png` |
 | `Python/tests/test_andersen_model.py` | Offline tests of the curve limits and parameter recovery |
@@ -29,6 +31,11 @@ python Python/tests/test_andersen_model.py
 Henry Hub front-month simulation (full implementation, 2026-10-30 calibration):
 
 ![Henry Hub simulation](Documentation/henry_hub_simulation.png)
+
+Production benchmark model (PCA) performance: WTI contracts at tenors 1, 12 and 24 simulated over 1 year
+with contract rolling (full implementation, 2026-10-30 calibration on 2 years of history, 3 components):
+
+![WTI PCA production model simulation](Documentation/wti_pca_production_simulation.png)
 
 Reference: Andersen, L. (2010). Markov models for commodity futures: theory and practice.
 Quantitative Finance, 10(8), 831-854.
