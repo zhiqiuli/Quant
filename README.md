@@ -1,8 +1,8 @@
 # Quant
 
-Quantitative finance research projects in derivatives pricing and risk.
+Quantitative finance research projects in derivatives pricing and risk, grouped by asset class.
 
-## Projects
+## Commodity
 
 ### [Two-factor Andersen model for commodity vol surfaces](TwoFactorAndersenRiskFactorModel/) 🛢️
 
@@ -11,6 +11,24 @@ modelling.
 
 - Overview of the model, a vol-curve fit and a synthetic-data demo
 - Details in the [project README](TwoFactorAndersenRiskFactorModel/README.md)
+
+### [Historical VaR of a WTI futures option](CommodityOptionVaR/) ⛽
+
+Historical VaR of a WTI futures option and an at-the-money straddle, priced with the normal model.
+
+- First page of the report, the P&L and history plots, and the pricer with tests
+- Details in the [project README](CommodityOptionVaR/README.md)
+
+### [Solar power purchase agreement](SolarPPA/) ☀️
+
+Fair fixed price and earnings-at-risk of a power purchase agreement with a solar farm at the PJM
+Western Hub.
+
+- First two pages of the report, the hourly shape and simulated earnings figures, and the model
+  with a demo on synthetic inputs and tests
+- Details in the [project README](SolarPPA/README.md)
+
+## Fixed income
 
 ### [Receiver swaption pricing with normal SABR](SABRSwaptionPricer/) 🔄
 
@@ -26,20 +44,7 @@ Euro-Bund futures option pricing with normal SABR: CTD DV01, Greeks, and histori
 - First page of the report, the smile and VaR plots, and a demo of the model
 - Details in the [project README](BondFutureOption/README.md)
 
-### [Scenario analysis of total return swaps on bond ETFs](BondEtfTrsScenario/) 📉
-
-Scenario P&L of total return swaps on bond ETFs, paying the return on the ETFs, or equivalently
-shorting them.
-
-- The proxy bond and G-spread versus OAS figures, and a demo of the scenario
-- Details in the [project README](BondEtfTrsScenario/README.md)
-
-### [Historical VaR of a WTI futures option](CommodityOptionVaR/) ⛽
-
-Historical VaR of a WTI futures option and an at-the-money straddle, priced with the normal model.
-
-- First page of the report, the P&L and history plots, and the pricer with tests
-- Details in the [project README](CommodityOptionVaR/README.md)
+## Equity
 
 ### [Equity dispersion volatility swaps](EquityDispersion/) 🌈
 
@@ -51,6 +56,18 @@ single names, short one on the index.
 - The pricer with an implied vol shock grid and a SABR smile, and a made-up example trade with
   tests
 - Details in the [project README](EquityDispersion/README.md)
+
+## Credit
+
+### [Scenario analysis of total return swaps on bond ETFs](BondEtfTrsScenario/) 📉
+
+Scenario P&L of total return swaps on bond ETFs, paying the return on the ETFs, or equivalently
+shorting them.
+
+- The proxy bond and G-spread versus OAS figures, and a demo of the scenario
+- Details in the [project README](BondEtfTrsScenario/README.md)
+
+## Cross-asset
 
 ### [Classic option pricing](ClassicOptionPricing/) 🧮
 

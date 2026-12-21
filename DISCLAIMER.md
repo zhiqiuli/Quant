@@ -27,9 +27,12 @@ information.
 The market data used in this research comes from public and commercially licensed sources,
 including but not limited to:
 
-- Bloomberg: government bond futures and options, bond yields, interest-rate curves and ETF prices
+- Bloomberg: government bond futures and options, bond yields, interest-rate curves, ETF prices,
+  and power and natural gas futures
 - CME Group and ICE exchange data, accessed through Databento: energy futures and options
   settlements
+- PJM Interconnection, through its public Data Miner 2 site: hourly real-time power prices and
+  solar generation
 - Yahoo Finance, accessed through the `yfinance` package: equity prices
 - Public publications of exchanges and central banks, such as Eurex contract specifications and
   European Central Bank data
