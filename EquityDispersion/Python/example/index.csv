@@ -1,0 +1,2 @@
+Ticker,Volatility Amount (USD),Weight (%),Volatility Strike,Volatility Cap,Expected N,CCY,Implied Vol
+INDEX_X,100000,100,18.00,45.00,250,USD,16.50

@@ -1,0 +1,10 @@
+{
+  "name": "Example: 6 made-up single names vs a made-up index",
+  "single_names": "single_names.csv",
+  "index": "index.csv",
+  "implied_vol_column": "Implied Vol",
+  "days_to_come": 124,
+  "calendar_days_to_valuation": 182,
+  "discount_rate": 0.04,
+  "prices": "prices"
+}

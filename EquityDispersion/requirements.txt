@@ -1,0 +1,5 @@
+numpy
+pandas>=2.1
+scipy                    # sabr_smile.py: the fits and the normal distribution
+pandas_market_calendars  # optional: the exchange calendar; without it a built-in NYSE holiday list is used
+yfinance                 # optional: downloads closes that are not saved
