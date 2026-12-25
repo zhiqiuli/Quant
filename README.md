@@ -46,6 +46,15 @@ Euro-Bund futures option pricing with normal SABR: CTD DV01, Greeks, and histori
 
 ## Equity
 
+### [Equity contingent receiver swaption](EquityContingentReceiver/) ☂️
+
+A receiver swaption that pays only if the S&P 500 closes below a barrier at expiry, a hedge against
+an equity sell-off that comes with a bond rally.
+
+- First page of the note, and the PV under two historical scenarios
+- The pricer (normal SABR, equity smile, Gaussian copula) with a demo on made-up inputs and tests
+- Details in the [project README](EquityContingentReceiver/README.md)
+
 ### [Equity dispersion volatility swaps](EquityDispersion/) 🌈
 
 Mid-life valuation of an equity dispersion trade: long capped volatility swaps on a basket of
