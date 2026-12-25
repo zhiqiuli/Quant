@@ -60,7 +60,7 @@ an equity sell-off that comes with a bond rally.
 Mid-life valuation of an equity dispersion trade: long capped volatility swaps on a basket of
 single names, short one on the index.
 
-- First page of the report, and results on two baskets: PV, PV change under two historical
+- First page of the report, and results on two demo baskets: PV, PV change under two historical
   scenarios and SABR fits
 - The pricer with an implied vol shock grid and a SABR smile, and a made-up example trade with
   tests
